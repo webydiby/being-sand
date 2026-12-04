@@ -19,7 +19,7 @@ const month = date.getMonth() + 1;
 const day = date.getDate();
 const week = ['일', '월', '화', '수', '목', '금', '토'][date.getDay()];
 
-const isIndex = window.location.pathname.endsWith('/index.html');
+const isIndex = window.location.pathname.endsWith('/index.html' || '/');
 const revisit = sessionStorage.getItem('visit') === 'true';
 
 sessionStorage.setItem('visit', 'true');
